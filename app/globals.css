@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+:root {
+  --sx-navy-950: #06101f;
+  --sx-navy-900: #0a1628;
+  --sx-navy-800: #0f213e;
+  --sx-blue-600: #2563eb;
+  --sx-blue-700: #1d4ed8;
+  --sx-sky-400: #38bdf8;
+  --sx-surface: #ffffff;
+  --sx-canvas: #f8fafc;
+  --sx-border: #e2e8f0;
+  --sx-text: #0f172a;
+  --sx-muted: #475569;
+}
+
+body {
+  background-color: var(--sx-canvas);
+  color: var(--sx-text);
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  min-height: 100vh;
+}
+
+.sx-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 1rem;
+  box-shadow: 0 1px 3px rgba(10, 22, 40, 0.04);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.sx-card-hover:hover {
+  border-color: #93c5fd;
+  box-shadow: 0 10px 25px -5px rgba(37, 99, 235, 0.1), 0 4px 10px -4px rgba(10, 22, 40, 0.06);
+  transform: translateY(-2px);
+}
+
+@keyframes sx-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.sx-animate-in {
+  animation: sx-fade-in 0.28s ease-out forwards;
+}
